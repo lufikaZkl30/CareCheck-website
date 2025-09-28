@@ -45,38 +45,14 @@ header nav ul li a {
 
 /* Hero Section */
 .hero {
-  position: relative;
-  background: #f5f9fc; /* warna dasar background */
-  padding: 80px 20px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background: #fff;
 }
-
-/* Lingkaran dekoratif */
-.hero::before {
-  content: "";
-  position: absolute;
-  right: 50px;   /* posisinya di kanan */
-  top: 50%;
-  transform: translateY(-50%);
-  width: 400px;   /* besar lingkaran */
-  height: 400px;
-  background: #6baecf;  /* warna biru muda */
-  border-radius: 50%;   /* bikin jadi bulat */
-  z-index: 0;
-}
-
-/* Gambar dokter biar di atas lingkaran */
-.hero img {
-  position: relative;
-  z-index: 1;
-}
-
-
-/*  */
 .hero-text {
-  max-width: 50%;
+  max-width: 60%;
 }
 .hero-text h1 {
   font-size: 36px;
